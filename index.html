@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maha Khudhair</title>
+    <meta
+      name="description"
+      content="صفحة روابط مختصرة: تعريف شخصي، حسابات السوشيال، وطريقة التواصل."
+    />
+    <meta property="og:title" content="Maha — روابط وشغل" />
+    <meta
+      property="og:description"
+      content="تعريف مختصر وروابط السوشيال وطريقة التواصل."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="light" />
+    <style>
+      :root {
+        --bg: #f7f8fc;
+        --card: #ffffff;
+        --text: #151d52;
+        --muted: #6b7280;
+        /* النيلي المفضل */
+        --primary: #030760;
+        --accent: #1da7e0;
+        --radius: 18px;
+        --shadow: 0 8px 24px rgba(3, 7, 96, 0.08);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto,
+          Noto Sans Arabic, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 48px auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: var(--card);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 28px;
+        margin-bottom: 18px;
+      }
+      header {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0;
+      }
+      p.lead {
+        margin: 0;
+        color: var(--muted);
+      }
+      .cta {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: var(--primary);
+        color: #fff;
+        transition: transform 0.06s ease, opacity 0.2s ease;
+      }
+      .cta:hover {
+        transform: translateY(-1px);
+        opacity: 0.95;
+      }
+
+      .section-title {
+        font-size: 14px;
+        letter-spacing: 0.6px;
+        color: var(--muted);
+        margin: 18px 0 10px;
+      }
+      .links {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 14px;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        text-decoration: none;
+        color: var(--text);
+        background: #fff;
+        transition: border-color 0.15s ease, transform 0.06s ease;
+      }
+      .btn:hover {
+        border-color: #cfe4ff;
+        transform: translateY(-1px);
+      }
+      .btn span {
+        font-weight: 600;
+      }
+      .btn small {
+        color: var(--muted);
+      }
+
+      footer {
+        font-size: 12px;
+        color: var(--muted);
+        text-align: center;
+        margin-top: 10px;
+      }
+      .note {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      @media (min-width: 560px) {
+        .links {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <header>
+          <h1>مها خضير</h1>
+          <p class="lead">
+            أبني مواقع متكاملة للشركات باستخدام WordPress، وأطوّر واجهات تفاعلية
+            حديثة باستخدام React.
+          </p>
+        </header>
+        <br />
+        <!-- زر الإجراء الرئيسي: واتساب -->
+        <!-- TODO: استبدلي 9647XXXXXXXX برقمك مع رمز الدولة بدون +، وعدّلي النص عند الحاجة -->
+        <a
+          class="cta"
+          href="https://wa.me/9647901660793?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D9%85%D9%87%D8%A7%D8%8C%20%D8%B1%D9%8A%D8%AF%20%D9%86%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%85%D9%88%D9%82%D8%B9%E2%80%94%20utm_source%3Dlinkinbio%26utm_medium%3Dcta%26utm_campaign%3Dcontact"
+          target="_blank"
+          rel="noopener"
+        >
+          ارسل رسالة عبر واتساب
+        </a>
+      </section>
+
+      <section class="card">
+        <div class="section">
+          <div class="section-title">السوشيال</div>
+          <div class="links">
+            <!-- TODO: غيّري روابط الحسابات إلى حساباتك الفعلية -->
+            <a
+              class="btn"
+              href="https://github.com/MahaKhudhair?utm_source=linkinbio&utm_medium=button&utm_campaign=social&utm_content=github"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>GitHub</span><small>/ المشاريع والكود</small>
+            </a>
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/maha-khudhair/?utm_source=linkinbio&utm_medium=button&utm_campaign=social&utm_content=linkedin"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>LinkedIn</span><small>/ الملفّ المهني</small>
+            </a>
+            <a class="btn" href="#" target="_blank" rel="noopener">
+              <span>Instagram</span><small></small>
+            </a>
+            <a
+              class="btn"
+              href="https://t.me/MahaKhudhair?utm_source=linkinbio&utm_medium=button&utm_campaign=social&utm_content=telegram"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Telegram</span><small></small>
+            </a>
+          </div>
+        </div>
+
+        <div class="section" style="margin-top: 16px">
+          <div class="section-title">التواصل</div>
+          <div class="links">
+            <!-- Email مع موضوع مخصص -->
+            <a
+              class="btn"
+              href="mailto:mahakhudhair001@gmail.com?subject=%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D9%8A%D8%A8&body=%D8%B0%D9%83%D8%B1%20%D9%85%D8%B5%D8%AF%D8%B1%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%3A%20utm_source%3Dlinkinbio%26utm_medium%3Dbutton%26utm_campaign%3Dcontact%26utm_content%3Demail"
+            >
+              <span>Email</span><small>/ mahakhudhair001@gmail.com</small>
+            </a>
+            <!-- واتساب ثانوي (ضمن التواصل) -->
+            <a
+              class="btn"
+              href="https://wa.me/9647901660793?text=%D8%B0%D9%83%D8%B1%20%D9%85%D8%B5%D8%AF%D8%B1%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%3A%20utm_source%3Dlinkinbio%26utm_medium%3Dbutton%26utm_campaign%3Dcontact%26utm_content%3Dwhatsapp"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>WhatsApp</span><small>/ رسالة مباشرة</small>
+            </a>
+          </div>
+          <p class="note" style="margin-top: 10px">
+            * تم تضمين معلمات تتبع UTM على الروابط لمعرفة مصادر النقرات.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        <div>© <span id="y"></span> Maha Khudhair— جميع الحقوق محفوظة</div>
+      </footer>
+    </main>
+
+    <script>
+      // سنة تلقائيًا
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
